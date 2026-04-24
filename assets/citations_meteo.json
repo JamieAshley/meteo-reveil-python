@@ -1,0 +1,137 @@
+{
+  "Clear": [
+    "Le ciel est limpide — comme ton esprit ce matin.",
+    "Lumière sur tes pas, confiance en ton souffle.",
+    "Commence sans crainte, le jour est avec toi.",
+    "Le soleil n’attend pas de permission pour briller.",
+    "Ton cœur est en phase avec l’aube.",
+    "Chaque rayon est une invitation à être toi.",
+    "L'éclat du matin reflète ta clarté intérieure."
+  ],
+  "Rain": [
+    "Même sous la pluie, ton courage rayonne.",
+    "Chaque goutte murmure : avance.",
+    "Le gris du ciel n'efface pas ta lumière.",
+    "La pluie lave les peurs, pas les rêves.",
+    "Ton feu intérieur ne craint pas les nuages.",
+    "Les averses nourrissent ta croissance.",
+    "La pluie tombe, mais toi tu t’élèves."
+  ],
+  "Clouds": [
+    "Les nuages sont là pour filtrer la clarté.",
+    "Ton calme traverse toute brume.",
+    "L'horizon te cache des merveilles à venir.",
+    "Même voilé, le ciel te regarde sourire.",
+    "L'ombre douce des nuages enveloppe ton matin.",
+    "La lumière cachée sait où te trouver.",
+    "Les silences du ciel te parlent avec tendresse."
+  ],
+  "Wind": [
+  "Le vent secoue les feuilles, mais pas ta paix intérieure.",
+  "Tu es la branche souple, jamais brisée par les rafales.",
+  "Même l’air agité te souffle un appel à l’équilibre.",
+  "Le mouvement du vent révèle ta force dans le lâcher-prise.",
+  "L’invisible qui danse te rappelle : avance sans crainte.",
+  "Ton souffle rejoint celui du monde, dans une même énergie.",
+  "Les turbulences ne sont que l’élan d’un nouveau départ."
+],
+"Drizzle": [
+  "La douceur de la bruine t’invite à ralentir.",
+  "Des gouttes légères effleurent ton matin sans l'alourdir.",
+  "Tu avances sous un voile de silence doré.",
+  "La brume humide ne mouille pas ton feu intérieur.",
+  "Cette pluie discrète bénit ton intention du jour.",
+  "La terre absorbe lentement ton courage.",
+  "Le murmure de l’eau accompagne ton souffle."
+],
+"Snow": [
+  "Chaque flocon est une promesse silencieuse.",
+  "Le monde ralentit — ton cœur peut se déposer.",
+  "Tu marches sur des pensées feutrées.",
+  "Le froid aiguise ta lucidité.",
+  "Même figé, ton esprit reste vivant.",
+  "Les cristaux du ciel rendent ta lumière visible.",
+  "Sous la neige, l’espoir pousse en secret."
+],
+"Thunderstorm": [
+  "Le fracas du ciel révèle ta stabilité intérieure.",
+  "Les éclairs te rappellent la clarté fulgurante en toi.",
+  "Chaque grondement est une question cosmique.",
+  "Le tumulte t'apprend à écouter ton propre calme.",
+  "Tu n’es pas emporté — tu danses dans l’orage.",
+  "La lumière violente te montre ce que tu refuses de voir.",
+  "Ce matin rugit, et toi tu restes ancré."
+],
+"Mist": [
+  "La clarté n’est pas absente, elle est simplement masquée.",
+  "Tu n’as pas besoin de tout voir pour avancer.",
+  "Le voile du monde te demande de sentir au lieu de regarder.",
+  "Tes pas sont sûrs, même sans ligne d’horizon.",
+  "Le brouillard invite à la présence pure.",
+  "La lenteur du matin devient un luxe.",
+  "Ce flou est une caresse, pas une fuite."
+],
+"Fog": [
+  "La clarté vient à ceux qui savent attendre.",
+  "Ta lumière intérieure traverse la brume extérieure.",
+  "Même la vision trouble peut guider l’âme.",
+  "Le silence du brouillard réveille ton écoute.",
+  "Chaque pas dans le flou confirme ton cap.",
+  "L’épaisseur du matin filtre l’agitation du monde.",
+  "Ta présence perce les voiles invisibles."
+],
+"Dust": [
+  "Tu traverses l’aridité avec souplesse.",
+  "Le vent sec transporte ton résilience.",
+  "Même dans l’inconfort, tu trouves ton cap.",
+  "Tes pensées sablées méritent un souffle neuf.",
+  "La lumière filtre à travers la poussière de l’instant.",
+  "Ta volonté ne se disperse pas avec le sable.",
+  "Chaque grain te polit un peu plus."
+],
+"Sand": [
+  "La chaleur te forge, le sable te modèle.",
+  "Ton calme est solide, même dans le désert.",
+  "La sécheresse révèle la clarté de ton intention.",
+  "Tu dessines ton chemin dans l’instable.",
+  "Ton pas laisse une trace discrète mais vraie.",
+  "Chaque grain raconte une histoire ancienne.",
+  "Le vent ne te pousse pas, il t’accompagne."
+],
+"Smoke": [
+  "Le monde est flou, mais ton cœur est net.",
+  "Tu respires même là où l’air se cache.",
+  "La densité du ciel amplifie ton attention.",
+  "Tu n’es pas envahi, tu es immergé.",
+  "La brume ne t’efface pas, elle te révèle autrement.",
+  "Tu trouves ton cap dans les zones sans repères.",
+  "Cette opacité nourrit ton instinct."
+],
+"Haze": [
+  "La lumière voilée adoucit ta vigilance.",
+  "Ce flou du ciel te rappelle de te recentrer.",
+  "Ton regard traverse ce voile subtil.",
+  "Même sans netteté, ton intention est précise.",
+  "Tu avances sans détour, porté par la confiance.",
+  "La lumière diffuse accompagne ton silence.",
+  "Ce matin flou n’atténue pas ta clarté intérieure."
+],
+"Squall": [
+  "Même au cœur du chaos, ton noyau est paisible.",
+  "Tu tournes avec force, mais tu ne te perds pas.",
+  "L’élan du vent réveille ton audace.",
+  "Le désordre du ciel révèle ton ordre intime.",
+  "Tu trouves ton équilibre dans la rotation.",
+  "Rien ne t’arrache à toi-même.",
+  "Tu es le centre dans la tempête."
+],
+"Tornado": [
+  "Tu résistes dans la vitesse qui t’entoure.",
+  "Ton calme intérieur défie la spirale extérieure.",
+  "Le tourbillon t’épure, pas t’efface.",
+  "Ton axe profond ne cède jamais.",
+  "Le vent fortifie ce qui est vrai en toi.",
+  "Même emporté, tu restes fidèle à ton centre.",
+  "Ce matin tumultueux révèle ta stabilité cachée."
+]
+}

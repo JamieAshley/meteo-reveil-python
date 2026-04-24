@@ -1,0 +1,16 @@
+{
+  "Clear": 2,
+  "Rain": 0,
+  "Clouds": 1,
+  "Drizzle": 1,
+  "Snow": 0,
+  "Thunderstorm": 0,
+  "Mist": 0,
+  "Fog": 0,
+  "Dust": 0,
+  "Sand": 0,
+  "Smoke": 0,
+  "Haze": 0,
+  "Squall": 0,
+  "Tornado": 0
+}
